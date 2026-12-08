@@ -311,7 +311,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/23cd1070-d9e5-43a5-b9aa-d5e293a8de2c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -474,7 +474,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a80bb649-7493-4913-8e75-16d99fb9a3dd")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -638,7 +638,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/2b47b11c-8d6e-4fac-8fea-39664fc83a72")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.76 1.56)
@@ -997,7 +997,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/7817f9af-9ff2-4e50-9509-d884751bfd13")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -1232,7 +1232,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/94e913e0-7cca-4814-a9c5-5d8b703e847f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -1456,7 +1456,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cad0221f-fe0e-46d2-a082-f5e075bf35eb")
+			(uuid "e0e1955a-3411-47ff-ab38-a8e54e48b406")
 			(effects
 				(font
 					(size 1 1)
@@ -1469,7 +1469,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "22cde2a8-d5c2-4516-9f95-dfdf40764f60")
+			(uuid "b625f9c9-005d-4511-bba6-b5dad7919635")
 			(effects
 				(font
 					(size 1 1)
@@ -1482,7 +1482,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6c49f917-5e48-4b33-840c-8fd0051c9094")
+			(uuid "03b4d82f-a6cd-4af4-99ad-07c64f311096")
 			(effects
 				(font
 					(size 1 1)
@@ -1495,7 +1495,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5aae7cce-48d8-40af-842f-0dabd640661a")
+			(uuid "1c1ea4bb-a7af-4c8f-bdd9-20fc51878fdc")
 			(effects
 				(font
 					(size 1 1)
@@ -1508,7 +1508,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f2a10304-b29c-42f4-b80f-9c37add39e38")
+			(uuid "3bcea48c-6137-4838-a9ef-ca9e58ae0c9c")
 			(effects
 				(font
 					(size 1 1)
@@ -1518,7 +1518,7 @@
 		)
 		(path "/cfa2a829-2163-4ef7-b10e-2b121502a27f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 0.2 -2.35)
@@ -1528,7 +1528,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "be248707-1090-411a-adda-d45c657cf3ed")
+			(uuid "369923e0-3917-4658-9001-1e6d76f6d988")
 		)
 		(fp_line
 			(start 0 -2.35)
@@ -1538,7 +1538,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ade7f271-613b-484e-9dd4-cf5f8df8f575")
+			(uuid "c61455e1-c28c-4c19-b5f1-018ba9dfa2fe")
 		)
 		(fp_line
 			(start 0.5 -1.75)
@@ -1548,7 +1548,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "adee57fd-ac66-4ddb-9524-e6de0d4f7c5a")
+			(uuid "cfa7d157-83d3-4e7a-9f25-4b8a786dbbbb")
 		)
 		(fp_line
 			(start 18.4 0.25)
@@ -1558,7 +1558,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "dc27bd98-b546-42e9-9b80-b3208a29d4bf")
+			(uuid "0d564deb-7c17-4c8b-8124-0a1837961064")
 		)
 		(fp_line
 			(start -2.4 0.25)
@@ -1568,7 +1568,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "25141505-7766-4ed0-9607-a729983fcdf5")
+			(uuid "daa5bda0-bcd3-45c5-9094-d303e53bb816")
 		)
 		(fp_line
 			(start 0.5 4.25)
@@ -1578,7 +1578,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "88fcbfb2-5cc1-4139-b122-a080346d80e7")
+			(uuid "57a0bb0b-a4dd-4f21-a622-8bfd753747d6")
 		)
 		(fp_arc
 			(start 0.2 -2.35)
@@ -1589,7 +1589,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "e050cc0a-4304-4501-8daa-1d09f0767419")
+			(uuid "66fec968-0a44-4697-944c-3c4da5ddbe24")
 		)
 		(fp_arc
 			(start 0 -2.35)
@@ -1600,7 +1600,7 @@
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "ae454ef7-1694-403e-892e-5cf26f72a57e")
+			(uuid "f61ac590-0239-4102-9d5c-6cdee95027a0")
 		)
 		(fp_line
 			(start 19.225 -3.175)
@@ -1610,7 +1610,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "a595dfb2-3546-4c7c-9c5e-780a18c3aad7")
+			(uuid "5c36e792-ce61-4d1b-a3d1-96057050390b")
 		)
 		(fp_line
 			(start -3.225 -3.175)
@@ -1620,7 +1620,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "5a628255-8578-485f-bf48-2dc8d7dc9256")
+			(uuid "7df98ff8-c922-4da6-91ef-662964987dae")
 		)
 		(fp_line
 			(start 19.225 8.75)
@@ -1630,7 +1630,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "dce3033c-e52a-4213-9976-6f8acfe4a7e2")
+			(uuid "bfc7ca74-b5dc-4375-9a81-9da40e13b2d8")
 		)
 		(fp_line
 			(start -3.225 8.75)
@@ -1640,7 +1640,7 @@
 				(type solid)
 			)
 			(layer "F.CrtYd")
-			(uuid "0e12e32d-95c2-4a55-841d-034f1ce69f39")
+			(uuid "9edca582-4fb1-4ee1-b32a-8037b47c211c")
 		)
 		(fp_line
 			(start 18.4 -1.75)
@@ -1650,7 +1650,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "f18c24a7-70c5-42bf-9435-5eb92c38e71c")
+			(uuid "7aeba791-7b80-49df-abb8-29d00e8a14a0")
 		)
 		(fp_line
 			(start -2.4 -1.75)
@@ -1660,7 +1660,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "496d02b3-976e-4ab6-bed0-619e38d9c625")
+			(uuid "8596edc6-0c9d-4c44-89f7-2823b305cbb2")
 		)
 		(fp_line
 			(start 18.4 4.25)
@@ -1670,7 +1670,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "e3255ffd-d83e-4a88-aa19-1c594362a7ea")
+			(uuid "31e14748-8d8a-4132-85a1-90e5b228445e")
 		)
 		(fp_line
 			(start 9.5 4.25)
@@ -1680,7 +1680,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "88eea10a-a19c-4568-90ca-a73cdc88e3b9")
+			(uuid "34f703b8-a2c6-4a57-95e3-be449d279f1f")
 		)
 		(fp_line
 			(start 6.5 4.25)
@@ -1690,7 +1690,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "284a7d47-abf5-4e54-aa2f-5128192f2396")
+			(uuid "a20aa6a4-860f-4dd0-88d9-ff01f051ef21")
 		)
 		(fp_line
 			(start -2.4 4.25)
@@ -1700,7 +1700,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "4ef0dce6-172b-4edf-b516-853ab5f70fce")
+			(uuid "d94a0c40-c2e0-41d4-bea0-64dc258e56c1")
 		)
 		(fp_line
 			(start 9.5 8.25)
@@ -1710,7 +1710,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "1fd0d66b-8f72-418b-9f4c-6162813840dd")
+			(uuid "3ff49727-6933-4325-870f-61b57f187066")
 		)
 		(fp_line
 			(start 6.5 8.25)
@@ -1720,7 +1720,7 @@
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "497fb149-552a-40ab-a450-4aff18a3dd81")
+			(uuid "be64a0b6-6148-4fec-8826-0c360576c275")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 8 2.787 90)
@@ -2057,7 +2057,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/66a9541a-da5c-4abd-84ae-b1e0a4761eb5")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -2291,7 +2291,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/aa8823fb-6e02-4ed6-9155-fdb5e87a944e")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -2513,7 +2513,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/34eb1e76-75f9-4fc0-932e-88a88fb2389c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -2697,7 +2697,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "100"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "aa37d463-d520-4c48-9b05-15e4fe910694")
@@ -2748,7 +2748,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2cacf073-0373-4099-8aac-e45d2983e927")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -2982,7 +2982,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/91fa6765-df91-4c1b-9c3a-62f7e2394703")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -3204,7 +3204,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6d9f916b-b04b-4a0a-aaee-89f320ea6fe6")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -3425,7 +3425,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d03baea6-5171-4aa9-bf84-748b03bf7588")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -3660,7 +3660,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/75403802-cafe-4583-8a1f-73754d0b29f1")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -3881,7 +3881,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0e32f20c-f84c-4c61-8d8b-a0c129b9c61a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -4103,7 +4103,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/52770cdb-ae14-4982-b460-800088eeeecb")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -4267,7 +4267,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8ab26e7a-feb5-4d8b-bc89-911e91c27aa7")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -4502,7 +4502,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7ef25f6d-d79e-4c85-97e9-c0b6cf4d0054")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -4724,7 +4724,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/60f0d311-c24c-4600-a21f-50c800af85e3")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -4948,7 +4948,7 @@
 		(property ki_fp_filters "SOT?143*")
 		(path "/bad60db8-3f39-44b6-8beb-8ae0ed816b5a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.65 1.56)
@@ -5248,7 +5248,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5efc61ad-3a20-4fcc-9ede-6ea6c91983fd")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -5482,7 +5482,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0deb0b27-5cea-4a4a-bb32-c6edf2ec0d47")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -5704,7 +5704,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/102a1cb3-6b99-4c20-b765-2b2fb823c9fb")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.745 -0.735)
@@ -5967,7 +5967,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/b023bcea-7d5e-49f6-b1c9-be2452dc2be9")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.67 -2)
@@ -6501,7 +6501,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9859ac6a-f7f7-4987-8cc8-8aa5303133f1")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -6723,7 +6723,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/67499e1c-7b15-4071-bb5d-04dc5e236f99")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -6946,7 +6946,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/51a679a2-56fb-4719-8391-3718756320b3")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -7106,7 +7106,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/34b7144a-f214-48eb-a700-024eb2911c36")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -7341,7 +7341,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d1285568-7e95-4e1c-aae5-2251608f4a46")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -7563,7 +7563,7 @@
 		(property ki_fp_filters "Pin* Test*")
 		(path "/be0f67df-d443-403f-ac99-1953eda455fd")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.745 0.735)
@@ -7839,7 +7839,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/35f17d6f-5aeb-41db-9e52-020639c0d541")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -8060,7 +8060,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5d232831-e9d8-4c61-bb18-d6dc6537e8bf")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -8224,7 +8224,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3c4d5750-ea77-424c-a5b1-04b21ba0b435")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -8400,7 +8400,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/85d54adb-3d61-4a54-a45c-85ffdc2cfa79")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -8635,7 +8635,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/9b1c5c89-8d1a-4a58-b958-c82b02be1969")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -8859,7 +8859,7 @@
 		(property ki_fp_filters "SOT?143*")
 		(path "/b47f5353-1e75-4ae9-8942-81c4b08cc4c1")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.65 -1.56)
@@ -9160,7 +9160,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/952ace97-50c7-4d36-9756-7fd28b4a8051")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -9395,7 +9395,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/363c55ba-b591-4262-a4e4-bafa586f3d23")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -9617,7 +9617,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/94091724-f45a-4898-af4c-486c0c06a0cd")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -9780,7 +9780,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/39c077b2-665f-494a-83e5-894f8a7e4a8d")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -10016,7 +10016,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/e04d2728-3780-499e-b796-855a4a52492a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -10250,7 +10250,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/34f5e4c1-8bce-4872-ad3b-0625d25a202c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -10497,7 +10497,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2bdf0385-e17c-4585-a6c6-56ae6b4cb852")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -10731,7 +10731,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0b08903b-5a19-44b6-9894-5cd6acb79cba")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -10895,7 +10895,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5d5458a0-eae7-49e8-b30d-8b7d74821111")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -11117,7 +11117,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/ca9a54c9-98e6-43bb-9bdc-88fef81da77a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -11340,7 +11340,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/0dd31a84-2933-4f07-bf00-072ff673f59d")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -11489,7 +11489,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/42a5ffd9-de65-49d2-b351-091a03ba15f4")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -11724,7 +11724,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6daf236c-4092-4b73-babb-07a42c29be5f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -11946,7 +11946,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/725fd248-f4ba-40c1-8d35-7e14a5c61aac")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -12168,7 +12168,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/09956fcc-062c-4832-b507-04ff4bbf0ddc")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -12456,7 +12456,7 @@
 		)
 		(path "/6244db2e-ae9e-4e7b-aad0-fd26b8ffccf2")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 7.5 -6)
@@ -13064,7 +13064,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0e9cf289-34f2-4ece-98db-f559959c52f7")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -13299,7 +13299,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/4142be38-fb42-412e-b7d0-fa2839a4e13a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -13533,7 +13533,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/c1887932-24e4-4411-b7e4-1b702caf3c71")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -13755,7 +13755,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/0f09845f-ebb1-4562-8fa0-c578b9da90ff")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -13916,7 +13916,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/89ccdda3-8097-4f77-8a21-f7cf2f8374c4")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -14100,7 +14100,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "100"
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(uuid "73f1d30a-674f-4541-bbfe-7bfb3b197bf5")
@@ -14151,7 +14151,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8577e916-b50e-4024-a403-586f31b92a8a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -14372,7 +14372,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/45ce3c40-c900-4ddb-b188-b821fc9bccd5")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -14658,7 +14658,7 @@
 		)
 		(path "/d4c43e35-a070-439d-a19c-89ebd6ee038c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -2.53 1.7)
@@ -15211,7 +15211,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5f95bf3a-198e-4768-8613-19cb42302c9b")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -15446,7 +15446,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1995dbc8-ee73-441d-ab85-cea2af431a93")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -15680,7 +15680,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/297cb96c-d9a0-43c1-aeb7-4ea1859fa184")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -15902,7 +15902,7 @@
 		(property ki_fp_filters "SOT?23*")
 		(path "/59966780-c6a7-4c0e-9273-14859924ed05")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 0.76 1.56)
@@ -16260,7 +16260,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/5805e930-3e86-44a5-b579-d4c0793df43f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -16495,7 +16495,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/76762bb4-ab64-406b-9be1-dd2628005ed9")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -16730,7 +16730,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7d61a5cf-503e-4ce4-9f4a-30c0050106ef")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -16951,7 +16951,7 @@
 		)
 		(path "/8eebb1a1-05a0-416d-8688-65db75b5147a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 8.6 -1.33)
@@ -17651,7 +17651,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/652728e4-431a-4fb4-a215-dbe5085b3804")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -1.38 -1.38)
@@ -17939,7 +17939,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/6ee8299c-1f7b-4f21-8dfd-96b74c026657")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -18161,7 +18161,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6effb7f4-a93b-4c05-9639-83907275ebe9")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -18396,7 +18396,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/61789247-b89c-445e-9d80-4f84093bdd05")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -18657,7 +18657,7 @@
 		)
 		(path "/72f2d645-5e48-4f22-8644-27ca70d0f0d4")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.53 1.85)
@@ -18908,7 +18908,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/d148a828-47e5-4b80-bb76-ea7239d3ead2")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -19130,7 +19130,7 @@
 		(property ki_fp_filters "MountingHole*")
 		(path "/ebb3954a-aa63-4554-bd19-72ef2490a4df")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr exclude_from_pos_files)
 		(fp_circle
 			(center 0 0)
@@ -19289,7 +19289,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/bad3b2da-d2fe-4991-af5e-be3307905494")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -19523,7 +19523,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2d3b2d86-e5fa-474b-9883-3141e60a7bb1")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -19758,7 +19758,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/2f2a84b0-0d3b-483c-aea4-2c7ce519df96")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -19921,7 +19921,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8d8f0205-6344-445a-89bf-dc43da9635f2")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -20155,7 +20155,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/1416456f-71c8-491f-b22d-d13f71bb54ba")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -20389,7 +20389,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/5216b833-fff2-4fa0-b8a5-273206b7a729")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -20610,7 +20610,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/59d63d37-3521-4eb0-acc6-5ce48b12daee")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -20786,7 +20786,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8f7e4091-a77a-4221-82e3-370db3de8013")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -21020,7 +21020,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/af884503-1db7-4917-8549-6ccd97c3b210")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -21241,7 +21241,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/e4a312a8-48ca-4eb4-84da-0e0045238266")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -21417,7 +21417,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/84b82b2c-6c99-40e1-8b55-a0b60dc42320")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -21652,7 +21652,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/468210af-6213-491b-8e09-ae7bde857fe0")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -21874,7 +21874,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/45e156e0-7859-409c-b256-8c24f30d164f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -22038,7 +22038,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f5e1fab1-7b07-4b1d-81eb-ee7718e93a9c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -22214,7 +22214,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b6ff9a0e-6fed-479b-b365-ed5de1419186")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -22435,7 +22435,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/39285702-4101-4108-a3c8-e77bef09c46f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -22599,7 +22599,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6ea6b8c0-29ad-46b3-8aa2-7ba08b7d0df0")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -22775,7 +22775,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/46d882f8-b27b-4fa6-bc79-14a2b8d821dc")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -23009,7 +23009,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7d8addf3-68f7-4ebb-a550-d5e0c5c862c8")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -23243,7 +23243,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/cf7aaf67-8153-4a81-89a1-ac180b34deff")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -23464,7 +23464,7 @@
 		(property ki_fp_filters "*Fuse*")
 		(path "/ca5ee9a4-98de-4f9a-84ad-c725b5e015b3")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.602064 -0.91)
@@ -23699,7 +23699,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/81ecd2a5-430c-4a01-8dea-049826e0c839")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -23934,7 +23934,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/f112fd1d-44d4-4336-95af-d85fe46792a0")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -24222,7 +24222,7 @@
 		)
 		(path "/1ee93556-ace5-422f-9782-75bf9de93c41")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 7.5 -6)
@@ -24844,7 +24844,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/32f3e787-9148-479f-8710-6324c7f0f63a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -25066,7 +25066,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/534fc64b-3223-4874-846b-8f9ebaedf1f8")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -25269,7 +25269,7 @@
 		)
 		(path "/98f16d46-6a25-47d0-bdac-99732505cb5a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start -0.53 1.85)
@@ -25520,7 +25520,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/13fe3530-f132-408d-8789-a83577793ce6")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 2.54 -5.08)
@@ -27631,7 +27631,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/19615a5f-83c1-4e2e-b1a3-ff24eeead98d")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -27866,7 +27866,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7ff036f5-0854-42e8-a7c6-a6659a068812")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -28101,7 +28101,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b0cf67f3-75e1-4e6e-9b45-99d06a076d77")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -28323,7 +28323,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/4529a0e4-c465-4ab1-885f-21c1349e79b9")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -28544,7 +28544,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/453b1f14-1643-4975-b79a-0e26e031bf2f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -28778,7 +28778,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/0bd3821f-0a82-473d-bd3e-eb254b14f923")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -29013,7 +29013,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/21494e7f-4490-4ad6-aae2-bb9d1a3dd98f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -29247,7 +29247,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7c98e6b4-36e8-45aa-9066-c3f8b45e6038")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -29482,7 +29482,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/050fbaa4-957a-4a25-b619-410eeeb919aa")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -29717,7 +29717,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8c11fff8-6348-4bb0-a5bc-88fb4fd56b22")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -29952,7 +29952,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/3527ed5d-acc1-44da-8953-4412419d18f6")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -30239,7 +30239,7 @@
 		)
 		(path "/2853f471-48cb-447e-9f4f-f4b618c9b733")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr through_hole)
 		(fp_line
 			(start 7.5 6)
@@ -30861,7 +30861,7 @@
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
 		(path "/d94bdf15-d7bf-40dc-815b-5c276a4d18db")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.06 2.56)
@@ -31313,7 +31313,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/c337a681-70c8-444b-a604-ab9aa7ad3610")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -31534,7 +31534,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f1c2c218-6035-4bd0-89ac-dae1b0d7a486")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 0.735)
@@ -31759,7 +31759,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f5d7c135-bc7d-4163-8f73-9334439c8d71")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -31928,7 +31928,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/6194aa1a-6a6f-40fa-98aa-aa3bbb3f789a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -32096,7 +32096,7 @@
 		(property ki_fp_filters "Potentiometer*")
 		(path "/a45d9750-d46f-4d38-9347-61c5c54ac8a3")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -2.61 -2.61)
@@ -32382,7 +32382,7 @@
 		(property ki_fp_filters "SOIC*3.9x4.9mm*P1.27mm* DIP*W7.62mm* TO*99* OnSemi*Micro8* TSSOP*3x3mm*P0.65mm* TSSOP*4.4x3mm*P0.65mm* MSOP*3x3mm*P0.65mm* SSOP*3.9x4.9mm*P0.635mm* LFCSP*2x2mm*P0.5mm* *SIP* SOIC*5.3x6.2mm*P1.27mm*")
 		(path "/bdea34c5-a48b-400c-8c8d-852a8a949d61")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start 2.06 2.56)
@@ -32852,7 +32852,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d57f7619-6482-4b5c-a050-a18204158c1f")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -33037,7 +33037,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "NP"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "50f0d138-8124-44cd-b6ca-10a50b69fb3c")
@@ -33078,7 +33078,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/a01e109d-fd81-4d80-bbde-777cc1ef7a73")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -33205,7 +33205,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "NP"
 			(at 0 -1.65 0)
 			(layer "B.Fab")
 			(uuid "6fca2dc9-68e8-4e2f-a2dc-f827ff6f051d")
@@ -33260,7 +33260,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/28db51b2-b10f-4426-aec0-1c986d793a09")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -33387,7 +33387,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "NP"
 			(at 0 -1.65 0)
 			(layer "B.Fab")
 			(uuid "2d7b6b6f-48b8-4ed0-aa8c-9c8fffd15eae")
@@ -33442,7 +33442,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/8ae4ec56-7cb4-4d1a-8435-5e7eac55ce4a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 -0.735)
@@ -33610,7 +33610,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/cc085446-846d-4faa-9ffb-9c6567d3175b")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 0.91)
@@ -33739,7 +33739,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "NP"
 			(at 0 -1.85 90)
 			(layer "B.Fab")
 			(uuid "36084dfa-5586-4f08-841b-158a53d771c4")
@@ -33780,7 +33780,7 @@
 		(property ki_fp_filters "CP_*")
 		(path "/f7f5d0a3-1f45-4397-a7bc-141008a2ea23")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -33949,7 +33949,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9beab67a-465e-4dfc-98c6-f948b17d77cd")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -34117,7 +34117,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/f3bcd6a9-6daa-4520-9ec0-c4846c18de5c")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.261252 -0.735)
@@ -34357,7 +34357,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/b84a3163-d610-4fdc-ac93-70ef32e0937a")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.227064 0.735)
@@ -34584,7 +34584,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/9ad4b198-8cd9-476e-9320-31ea1c7a8279")
 		(sheetname "/")
-		(sheetfile "AN6291_encoder.kicad_sch")
+		(sheetfile "AN6291-DBX-Portable-Encoder+Decoder.kicad_sch")
 		(attr smd)
 		(fp_line
 			(start -0.711252 -0.91)
@@ -45424,6 +45424,54 @@
 		)
 	)
 	(zone
+		(net 80)
+		(net_name "Net-(J4-Pad4)")
+		(layer "F.Cu")
+		(uuid "22071c2d-a036-488e-b809-65966025299b")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 142.75784 107.699) (xy 142.590093 107.703823) (xy 142.442693 107.717582) (xy 142.312953 107.739163)
+				(xy 142.197632 107.767527) (xy 141.985205 107.846369) (xy 141.775726 107.952453) (xy 141.633776 108.026638)
+				(xy 141.475823 108.098953) (xy 141.290241 108.165189) (xy 141.065401 108.221136) (xy 141.279 109.3)
+				(xy 142.358864 109.514599) (xy 142.382081 109.306048) (xy 142.374579 109.051969) (xy 142.345325 108.786958)
+				(xy 142.31491 108.480002) (xy 142.317131 108.346146) (xy 142.339481 108.229568) (xy 142.388344 108.133416)
+				(xy 142.424713 108.093984) (xy 142.470103 108.060839) (xy 142.525313 108.034375) (xy 142.59114 108.014984)
+				(xy 142.75784 107.999)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 142.75784 107.699) (xy 142.590093 107.703823) (xy 142.442693 107.717582) (xy 142.312953 107.739163)
+				(xy 142.197632 107.767527) (xy 141.985205 107.846369) (xy 141.775726 107.952453) (xy 141.633776 108.026638)
+				(xy 141.475823 108.098953) (xy 141.290241 108.165189) (xy 141.065401 108.221136) (xy 141.279 109.3)
+				(xy 142.358864 109.514599) (xy 142.382081 109.306048) (xy 142.374579 109.051969) (xy 142.345325 108.786958)
+				(xy 142.31491 108.480002) (xy 142.317131 108.346146) (xy 142.339481 108.229568) (xy 142.388344 108.133416)
+				(xy 142.424713 108.093984) (xy 142.470103 108.060839) (xy 142.525313 108.034375) (xy 142.59114 108.014984)
+				(xy 142.75784 107.999)
+			)
+		)
+	)
+	(zone
 		(net 35)
 		(net_name "Net-(U1-RMS_IN–_B)")
 		(layer "F.Cu")
@@ -45772,6 +45820,52 @@
 			(pts
 				(xy 142.647453 94.785801) (xy 142.947453 94.785801) (xy 143.462629 93.645629) (xy 142.797453 92.800173)
 				(xy 142.132277 93.645629)
+			)
+		)
+	)
+	(zone
+		(net 56)
+		(net_name "/mic in Sx")
+		(layer "F.Cu")
+		(uuid "266a6637-5497-4431-aa95-3fb2df8bc5e6")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30004)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 157.913912 107.723956) (xy 157.797593 107.833339) (xy 157.688761 107.921904) (xy 157.591594 107.988462)
+				(xy 157.498478 108.040508) (xy 157.319451 108.108829) (xy 157.123482 108.144578) (xy 156.895892 108.160144)
+				(xy 156.639572 108.176993) (xy 156.335401 108.221136) (xy 156.549293 109.300707) (xy 157.628864 109.514599)
+				(xy 157.673196 109.208406) (xy 157.689855 108.954109) (xy 157.708441 108.700568) (xy 157.728671 108.581152)
+				(xy 157.762421 108.462588) (xy 157.814362 108.341837) (xy 157.889166 108.215863) (xy 157.991503 108.081626)
+				(xy 158.126044 107.936088)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 157.913912 107.723956) (xy 157.797593 107.833339) (xy 157.688761 107.921904) (xy 157.591594 107.988462)
+				(xy 157.498478 108.040508) (xy 157.319451 108.108829) (xy 157.123482 108.144578) (xy 156.895892 108.160144)
+				(xy 156.639572 108.176993) (xy 156.335401 108.221136) (xy 156.549293 109.300707) (xy 157.628864 109.514599)
+				(xy 157.673196 109.208406) (xy 157.689855 108.954109) (xy 157.708441 108.700568) (xy 157.728671 108.581152)
+				(xy 157.762421 108.462588) (xy 157.814362 108.341837) (xy 157.889166 108.215863) (xy 157.991503 108.081626)
+				(xy 158.126044 107.936088)
 			)
 		)
 	)
@@ -46360,6 +46454,54 @@
 		)
 	)
 	(zone
+		(net 58)
+		(net_name "/mic in Dx")
+		(layer "F.Cu")
+		(uuid "32b0f9d1-d517-44c3-a214-3da1b1f41ff3")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 148.02784 110.601) (xy 147.930069 110.596087) (xy 147.846996 110.5817) (xy 147.783046 110.560718)
+				(xy 147.729666 110.532665) (xy 147.687717 110.499555) (xy 147.653999 110.460683) (xy 147.607161 110.363007)
+				(xy 147.585219 110.227261) (xy 147.591025 110.027633) (xy 147.615325 109.813042) (xy 147.650834 109.451769)
+				(xy 147.650905 109.267313) (xy 147.628864 109.085401) (xy 146.549 109.3) (xy 146.335401 110.378864)
+				(xy 146.617016 110.452954) (xy 146.858608 110.551283) (xy 147.045726 110.647547) (xy 147.232133 110.743)
+				(xy 147.439012 110.823919) (xy 147.559008 110.855713) (xy 147.694777 110.880015) (xy 147.84987 110.895539)
+				(xy 148.02784 110.901)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 148.02784 110.601) (xy 147.930069 110.596087) (xy 147.846996 110.5817) (xy 147.783046 110.560718)
+				(xy 147.729666 110.532665) (xy 147.687717 110.499555) (xy 147.653999 110.460683) (xy 147.607161 110.363007)
+				(xy 147.585219 110.227261) (xy 147.591025 110.027633) (xy 147.615325 109.813042) (xy 147.650834 109.451769)
+				(xy 147.650905 109.267313) (xy 147.628864 109.085401) (xy 146.549 109.3) (xy 146.335401 110.378864)
+				(xy 146.617016 110.452954) (xy 146.858608 110.551283) (xy 147.045726 110.647547) (xy 147.232133 110.743)
+				(xy 147.439012 110.823919) (xy 147.559008 110.855713) (xy 147.694777 110.880015) (xy 147.84987 110.895539)
+				(xy 148.02784 110.901)
+			)
+		)
+	)
+	(zone
 		(net 13)
 		(net_name "Net-(C10-Pad1)")
 		(layer "F.Cu")
@@ -46872,93 +47014,6 @@
 		)
 	)
 	(zone
-		(net 100)
-		(net_name "Net-(J5-Pad5)")
-		(layer "F.Cu")
-		(uuid "3e6f1430-137c-40f4-a4f7-68f299367663")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 180.004945 72.347897) (xy 180.075351 72.284433) (xy 180.14252 72.237571) (xy 180.201708 72.20817)
-				(xy 180.25874 72.190957) (xy 180.312072 72.185076) (xy 180.363899 72.188964) (xy 180.469023 72.225426)
-				(xy 180.586393 72.307043) (xy 180.73581 72.45578) (xy 180.835623 72.568719) (xy 181.041568 72.794493)
-				(xy 181.15541 72.90059) (xy 181.278873 72.994617) (xy 181.890707 72.079293) (xy 181.278873 71.165383)
-				(xy 181.002999 71.328811) (xy 180.738032 71.448065) (xy 180.611117 71.496744) (xy 180.410085 71.576189)
-				(xy 180.204935 71.679039) (xy 180.096115 71.747842) (xy 179.980623 71.832819) (xy 179.856579 71.937409)
-				(xy 179.722103 72.065055)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 180.004945 72.347897) (xy 180.075351 72.284433) (xy 180.14252 72.237571) (xy 180.201708 72.20817)
-				(xy 180.25874 72.190957) (xy 180.312072 72.185076) (xy 180.363899 72.188964) (xy 180.469023 72.225426)
-				(xy 180.586393 72.307043) (xy 180.73581 72.45578) (xy 180.835623 72.568719) (xy 181.041568 72.794493)
-				(xy 181.15541 72.90059) (xy 181.278873 72.994617) (xy 181.890707 72.079293) (xy 181.278873 71.165383)
-				(xy 181.002999 71.328811) (xy 180.738032 71.448065) (xy 180.611117 71.496744) (xy 180.410085 71.576189)
-				(xy 180.204935 71.679039) (xy 180.096115 71.747842) (xy 179.980623 71.832819) (xy 179.856579 71.937409)
-				(xy 179.722103 72.065055)
-			)
-		)
-	)
-	(zone
-		(net 64)
-		(net_name "Net-(C40-Pad1)")
-		(layer "F.Cu")
-		(uuid "405fe534-c6be-4cb9-abe8-17019d64b8bc")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30097)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 154.415 83.944712) (xy 154.715 83.944712) (xy 155.410236 83.74) (xy 155.3325 83.039) (xy 154.82 82.851056)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 155.325697 83.036505) (xy 155.332285 83.042571) (xy 155.333298 83.0462) (xy 155.409155 83.730255)
-				(xy 155.406661 83.738856) (xy 155.400831 83.742769) (xy 154.716617 83.944236) (xy 154.713312 83.944712)
-				(xy 154.431809 83.944712) (xy 154.423536 83.941285) (xy 154.420109 83.933012) (xy 154.420837 83.928949)
-				(xy 154.494417 83.730255) (xy 154.81595 82.861991) (xy 154.822036 82.855425) (xy 154.830948 82.855071)
-			)
-		)
-	)
-	(zone
 		(net 75)
 		(net_name "+5u3V")
 		(layer "F.Cu")
@@ -47310,6 +47365,42 @@
 				(xy 156.434417 95.21948) (xy 156.43144 95.227277) (xy 155.941764 95.775137) (xy 155.933696 95.779022)
 				(xy 155.926553 95.777076) (xy 155.430572 95.446557) (xy 155.425588 95.439118) (xy 155.426706 95.431373)
 				(xy 155.775453 94.76894) (xy 155.782339 94.763216)
+			)
+		)
+	)
+	(zone
+		(net 64)
+		(net_name "Net-(C40-Pad1)")
+		(layer "F.Cu")
+		(uuid "4b6db0fd-8d33-4b49-8fb0-e3c57e744a6e")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30009)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 154.415 83.944712) (xy 154.715 83.944712) (xy 155.410236 83.74) (xy 155.3325 83.039) (xy 154.82 82.851056)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 154.415 83.944712) (xy 154.715 83.944712) (xy 155.410236 83.74) (xy 155.3325 83.039) (xy 154.82 82.851056)
 			)
 		)
 	)
@@ -48143,6 +48234,42 @@
 		)
 	)
 	(zone
+		(net 62)
+		(net_name "Net-(C39-Pad1)")
+		(layer "F.Cu")
+		(uuid "608c338e-1b31-456b-8d1d-b5b065216d7e")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30008)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 156.2125 92.0875) (xy 155.8125 92.0875) (xy 155.51903 92.754329) (xy 156.0125 93.301) (xy 156.50597 92.754329)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 156.2125 92.0875) (xy 155.8125 92.0875) (xy 155.51903 92.754329) (xy 156.0125 93.301) (xy 156.50597 92.754329)
+			)
+		)
+	)
+	(zone
 		(net 15)
 		(net_name "Net-(C12-Pad2)")
 		(layer "F.Cu")
@@ -48266,6 +48393,42 @@
 				(xy 141.218724 102.630017) (xy 141.163965 102.508293) (xy 141.163965 102.508292) (xy 141.120064 102.446319)
 				(xy 141.061251 102.381632) (xy 141.058221 102.373205) (xy 141.061634 102.365489) (xy 141.25801 102.169113)
 				(xy 141.266282 102.165687)
+			)
+		)
+	)
+	(zone
+		(net 71)
+		(net_name "Net-(U3A--)")
+		(layer "F.Cu")
+		(uuid "62d921a5-b462-4256-a9b6-ba18cf1ca928")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30010)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 153.145 84.2525) (xy 153.445 84.2525) (xy 153.914034 83.688654) (xy 153.5075 83.039) (xy 152.995 83.49)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 153.145 84.2525) (xy 153.445 84.2525) (xy 153.914034 83.688654) (xy 153.5075 83.039) (xy 152.995 83.49)
 			)
 		)
 	)
@@ -49232,52 +49395,6 @@
 		)
 	)
 	(zone
-		(net 70)
-		(net_name "Net-(U3B--)")
-		(layer "F.Cu")
-		(uuid "7424ef4f-ba56-4340-b802-86c7ffa5950f")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30268)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 153.661246 92.985878) (xy 153.727562 93.058817) (xy 153.771465 93.120793) (xy 153.826224 93.242517)
-				(xy 153.865485 93.339688) (xy 153.938059 93.466671) (xy 154.188207 93.300707) (xy 154.354171 93.050559)
-				(xy 154.199439 92.965596) (xy 154.130017 92.938724) (xy 154.014204 92.887489) (xy 153.949711 92.842787)
-				(xy 153.873378 92.773746)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 153.88163 92.78121) (xy 153.949709 92.842786) (xy 153.94971 92.842787) (xy 154.014201 92.887487)
-				(xy 154.014204 92.887489) (xy 154.130017 92.938724) (xy 154.198714 92.965315) (xy 154.200113 92.965966)
-				(xy 154.343019 93.044435) (xy 154.348622 93.051421) (xy 154.347644 93.060322) (xy 154.347137 93.061159)
-				(xy 154.189515 93.298734) (xy 154.186234 93.302015) (xy 153.948479 93.459757) (xy 153.939691 93.461476)
-				(xy 153.932262 93.456476) (xy 153.931865 93.455834) (xy 153.865876 93.340373) (xy 153.865187 93.338951)
-				(xy 153.826224 93.242517) (xy 153.771465 93.120793) (xy 153.771465 93.120792) (xy 153.727564 93.058819)
-				(xy 153.668751 92.994132) (xy 153.665721 92.985705) (xy 153.669134 92.977989) (xy 153.86551 92.781613)
-				(xy 153.873782 92.778187)
-			)
-		)
-	)
-	(zone
 		(net 44)
 		(net_name "9V mic")
 		(layer "F.Cu")
@@ -49663,6 +49780,44 @@
 		)
 	)
 	(zone
+		(net 62)
+		(net_name "Net-(C39-Pad1)")
+		(layer "F.Cu")
+		(uuid "7e445939-b450-4932-948b-1e479d807354")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30007)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 155.247377 92.362923) (xy 155.035245 92.575055) (xy 155.5 93.519431) (xy 156.013207 93.300707)
+				(xy 156.021148 92.6)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 155.247377 92.362923) (xy 155.035245 92.575055) (xy 155.5 93.519431) (xy 156.013207 93.300707)
+				(xy 156.021148 92.6)
+			)
+		)
+	)
+	(zone
 		(net 64)
 		(net_name "Net-(C40-Pad1)")
 		(layer "F.Cu")
@@ -49849,6 +50004,52 @@
 			(pts
 				(xy 110.614114 98.465702) (xy 110.401982 98.677834) (xy 110.632453 99.403279) (xy 111.35816 99.42188)
 				(xy 111.564559 98.921173)
+			)
+		)
+	)
+	(zone
+		(net 101)
+		(net_name "Net-(J5-Pad2)")
+		(layer "F.Cu")
+		(uuid "8623c735-5e9b-4ebe-9c8a-6beff0cb234c")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 179.811136 82.28) (xy 179.978433 82.284914) (xy 180.124184 82.299311) (xy 180.243773 82.320907)
+				(xy 180.349769 82.349926) (xy 180.530496 82.428184) (xy 180.703131 82.542747) (xy 180.871207 82.680341)
+				(xy 181.053058 82.830166) (xy 181.278873 82.994617) (xy 181.891 82.08) (xy 181.278873 81.165383)
+				(xy 181.013599 81.361317) (xy 180.871206 81.47966) (xy 180.668208 81.64336) (xy 180.565549 81.711692)
+				(xy 180.454466 81.769739) (xy 180.32922 81.816547) (xy 180.184075 81.851163) (xy 180.013293 81.872632)
+				(xy 179.811136 81.88)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 179.811136 82.28) (xy 179.978433 82.284914) (xy 180.124184 82.299311) (xy 180.243773 82.320907)
+				(xy 180.349769 82.349926) (xy 180.530496 82.428184) (xy 180.703131 82.542747) (xy 180.871207 82.680341)
+				(xy 181.053058 82.830166) (xy 181.278873 82.994617) (xy 181.891 82.08) (xy 181.278873 81.165383)
+				(xy 181.013599 81.361317) (xy 180.871206 81.47966) (xy 180.668208 81.64336) (xy 180.565549 81.711692)
+				(xy 180.454466 81.769739) (xy 180.32922 81.816547) (xy 180.184075 81.851163) (xy 180.013293 81.872632)
+				(xy 179.811136 81.88)
 			)
 		)
 	)
@@ -50195,6 +50396,44 @@
 		)
 	)
 	(zone
+		(net 70)
+		(net_name "Net-(U3B--)")
+		(layer "F.Cu")
+		(uuid "8ede6ce4-4aa5-4ff8-a7a2-bea68a10b0ac")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30006)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 153.429043 92.329411) (xy 153.216911 92.541543) (xy 153.675 93.512284) (xy 154.188207 93.300707)
+				(xy 154.212284 92.6)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 153.429043 92.329411) (xy 153.216911 92.541543) (xy 153.675 93.512284) (xy 154.188207 93.300707)
+				(xy 154.212284 92.6)
+			)
+		)
+	)
+	(zone
 		(net 33)
 		(net_name "VCC")
 		(layer "F.Cu")
@@ -50354,52 +50593,6 @@
 		)
 	)
 	(zone
-		(net 56)
-		(net_name "/mic in Sx")
-		(layer "F.Cu")
-		(uuid "92901efe-b8bb-462a-88f0-5ded4610d4cf")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30006)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 157.913912 107.723956) (xy 157.797593 107.833339) (xy 157.688761 107.921904) (xy 157.591594 107.988462)
-				(xy 157.498478 108.040508) (xy 157.319451 108.108829) (xy 157.123482 108.144578) (xy 156.895892 108.160144)
-				(xy 156.639572 108.176993) (xy 156.335401 108.221136) (xy 156.549293 109.300707) (xy 157.628864 109.514599)
-				(xy 157.673196 109.208406) (xy 157.689855 108.954109) (xy 157.708441 108.700568) (xy 157.728671 108.581152)
-				(xy 157.762421 108.462588) (xy 157.814362 108.341837) (xy 157.889166 108.215863) (xy 157.991503 108.081626)
-				(xy 158.126044 107.936088)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 157.913912 107.723956) (xy 157.797593 107.833339) (xy 157.688761 107.921904) (xy 157.591594 107.988462)
-				(xy 157.498478 108.040508) (xy 157.319451 108.108829) (xy 157.123482 108.144578) (xy 156.895892 108.160144)
-				(xy 156.639572 108.176993) (xy 156.335401 108.221136) (xy 156.549293 109.300707) (xy 157.628864 109.514599)
-				(xy 157.673196 109.208406) (xy 157.689855 108.954109) (xy 157.708441 108.700568) (xy 157.728671 108.581152)
-				(xy 157.762421 108.462588) (xy 157.814362 108.341837) (xy 157.889166 108.215863) (xy 157.991503 108.081626)
-				(xy 158.126044 107.936088)
-			)
-		)
-	)
-	(zone
 		(net 18)
 		(net_name "Net-(Q2-E)")
 		(layer "F.Cu")
@@ -50483,46 +50676,6 @@
 				(xy 178.873523 95.524762) (xy 178.874153 95.524372) (xy 178.989631 95.458373) (xy 178.991039 95.45769)
 				(xy 179.087483 95.418724) (xy 179.209206 95.363965) (xy 179.271183 95.320062) (xy 179.335867 95.26125)
 				(xy 179.344294 95.258221)
-			)
-		)
-	)
-	(zone
-		(net 71)
-		(net_name "Net-(U3A--)")
-		(layer "F.Cu")
-		(uuid "95287b14-c060-49be-b25f-6f4d1d3d65c0")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30150)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 153.145 84.2525) (xy 153.445 84.2525) (xy 153.914034 83.688654) (xy 153.5075 83.039) (xy 152.995 83.49)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 153.513671 83.049153) (xy 153.514806 83.050676) (xy 153.909541 83.681475) (xy 153.911025 83.690306)
-				(xy 153.908618 83.695163) (xy 153.517768 84.165021) (xy 153.452855 84.243058) (xy 153.448509 84.248282)
-				(xy 153.440584 84.252451) (xy 153.439514 84.2525) (xy 153.154623 84.2525) (xy 153.14635 84.249073)
-				(xy 153.143143 84.243058) (xy 153.089564 83.9707) (xy 152.996297 83.496595) (xy 152.998063 83.487818)
-				(xy 153.000041 83.485563) (xy 153.497161 83.048098) (xy 153.505633 83.045206)
 			)
 		)
 	)
@@ -51369,47 +51522,6 @@
 		)
 	)
 	(zone
-		(net 70)
-		(net_name "Net-(U3B--)")
-		(layer "F.Cu")
-		(uuid "a4e2c796-aaad-42f1-90b9-ab5507a5d82f")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30059)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 153.429043 92.329411) (xy 153.216911 92.541543) (xy 153.675 93.512284) (xy 154.188207 93.300707)
-				(xy 154.212284 92.6)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 153.435956 92.331799) (xy 154.204114 92.597177) (xy 154.210815 92.603118) (xy 154.211987 92.608638)
-				(xy 154.188466 93.293167) (xy 154.184757 93.301317) (xy 154.181232 93.303582) (xy 153.685289 93.508041)
-				(xy 153.676335 93.508026) (xy 153.670249 93.502217) (xy 153.575157 93.300707) (xy 153.244497 92.6)
-				(xy 153.220424 92.548987) (xy 153.219992 92.540043) (xy 153.22273 92.535723) (xy 153.423868 92.334585)
-				(xy 153.43214 92.331159)
-			)
-		)
-	)
-	(zone
 		(net 74)
 		(net_name "+5u2V")
 		(layer "F.Cu")
@@ -51986,13 +52098,13 @@
 		)
 	)
 	(zone
-		(net 81)
-		(net_name "Net-(J4-Pad3)")
+		(net 100)
+		(net_name "Net-(J5-Pad5)")
 		(layer "F.Cu")
-		(uuid "b1284b55-1a0f-4cd9-96e0-35ab04bd6d03")
+		(uuid "b31ecfe9-29f6-470e-ae4a-d8dc0d6f05e1")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30007)
+		(priority 30000)
 		(attr
 			(teardrop
 				(type padvia)
@@ -52011,23 +52123,25 @@
 		)
 		(polygon
 			(pts
-				(xy 137.856044 110.663912) (xy 137.746661 110.547593) (xy 137.658095 110.438761) (xy 137.591537 110.341594)
-				(xy 137.539491 110.248478) (xy 137.47117 110.069451) (xy 137.435421 109.873483) (xy 137.419855 109.645891)
-				(xy 137.403006 109.389572) (xy 137.358864 109.085401) (xy 136.279293 109.299293) (xy 136.065401 110.378864)
-				(xy 136.371594 110.423196) (xy 136.625891 110.439855) (xy 136.879431 110.458441) (xy 136.998848 110.478671)
-				(xy 137.117412 110.512421) (xy 137.238162 110.564362) (xy 137.364137 110.639166) (xy 137.498374 110.741503)
-				(xy 137.643912 110.876044)
+				(xy 180.004945 72.347897) (xy 180.075351 72.284433) (xy 180.14252 72.237571) (xy 180.201708 72.20817)
+				(xy 180.25874 72.190957) (xy 180.312072 72.185076) (xy 180.363899 72.188964) (xy 180.469023 72.225426)
+				(xy 180.586393 72.307043) (xy 180.73581 72.45578) (xy 180.835623 72.568719) (xy 181.041568 72.794493)
+				(xy 181.15541 72.90059) (xy 181.278873 72.994617) (xy 181.890707 72.079293) (xy 181.278873 71.165383)
+				(xy 181.002999 71.328811) (xy 180.738032 71.448065) (xy 180.611117 71.496744) (xy 180.410085 71.576189)
+				(xy 180.204935 71.679039) (xy 180.096115 71.747842) (xy 179.980623 71.832819) (xy 179.856579 71.937409)
+				(xy 179.722103 72.065055)
 			)
 		)
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 137.856044 110.663912) (xy 137.746661 110.547593) (xy 137.658095 110.438761) (xy 137.591537 110.341594)
-				(xy 137.539491 110.248478) (xy 137.47117 110.069451) (xy 137.435421 109.873483) (xy 137.419855 109.645891)
-				(xy 137.403006 109.389572) (xy 137.358864 109.085401) (xy 136.279293 109.299293) (xy 136.065401 110.378864)
-				(xy 136.371594 110.423196) (xy 136.625891 110.439855) (xy 136.879431 110.458441) (xy 136.998848 110.478671)
-				(xy 137.117412 110.512421) (xy 137.238162 110.564362) (xy 137.364137 110.639166) (xy 137.498374 110.741503)
-				(xy 137.643912 110.876044)
+				(xy 180.004945 72.347897) (xy 180.075351 72.284433) (xy 180.14252 72.237571) (xy 180.201708 72.20817)
+				(xy 180.25874 72.190957) (xy 180.312072 72.185076) (xy 180.363899 72.188964) (xy 180.469023 72.225426)
+				(xy 180.586393 72.307043) (xy 180.73581 72.45578) (xy 180.835623 72.568719) (xy 181.041568 72.794493)
+				(xy 181.15541 72.90059) (xy 181.278873 72.994617) (xy 181.890707 72.079293) (xy 181.278873 71.165383)
+				(xy 181.002999 71.328811) (xy 180.738032 71.448065) (xy 180.611117 71.496744) (xy 180.410085 71.576189)
+				(xy 180.204935 71.679039) (xy 180.096115 71.747842) (xy 179.980623 71.832819) (xy 179.856579 71.937409)
+				(xy 179.722103 72.065055)
 			)
 		)
 	)
@@ -52306,101 +52420,6 @@
 			(pts
 				(xy 167.584575 101.899301) (xy 167.584575 101.599301) (xy 167.191978 101.460719) (xy 166.933575 101.749301)
 				(xy 167.191978 102.037883)
-			)
-		)
-	)
-	(zone
-		(net 58)
-		(net_name "/mic in Dx")
-		(layer "F.Cu")
-		(uuid "b944acdf-fdc7-45a0-9082-5a52ef93afc7")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30004)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 148.02784 110.601) (xy 147.930069 110.596087) (xy 147.846996 110.5817) (xy 147.783046 110.560718)
-				(xy 147.729666 110.532665) (xy 147.687717 110.499555) (xy 147.653999 110.460683) (xy 147.607161 110.363007)
-				(xy 147.585219 110.227261) (xy 147.591025 110.027633) (xy 147.615325 109.813042) (xy 147.650834 109.451769)
-				(xy 147.650905 109.267313) (xy 147.628864 109.085401) (xy 146.549 109.3) (xy 146.335401 110.378864)
-				(xy 146.617016 110.452954) (xy 146.858608 110.551283) (xy 147.045726 110.647547) (xy 147.232133 110.743)
-				(xy 147.439012 110.823919) (xy 147.559008 110.855713) (xy 147.694777 110.880015) (xy 147.84987 110.895539)
-				(xy 148.02784 110.901)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 148.02784 110.601) (xy 147.930069 110.596087) (xy 147.846996 110.5817) (xy 147.783046 110.560718)
-				(xy 147.729666 110.532665) (xy 147.687717 110.499555) (xy 147.653999 110.460683) (xy 147.607161 110.363007)
-				(xy 147.585219 110.227261) (xy 147.591025 110.027633) (xy 147.615325 109.813042) (xy 147.650834 109.451769)
-				(xy 147.650905 109.267313) (xy 147.628864 109.085401) (xy 146.549 109.3) (xy 146.335401 110.378864)
-				(xy 146.617016 110.452954) (xy 146.858608 110.551283) (xy 147.045726 110.647547) (xy 147.232133 110.743)
-				(xy 147.439012 110.823919) (xy 147.559008 110.855713) (xy 147.694777 110.880015) (xy 147.84987 110.895539)
-				(xy 148.02784 110.901)
-			)
-		)
-	)
-	(zone
-		(net 71)
-		(net_name "Net-(U3A--)")
-		(layer "F.Cu")
-		(uuid "b95a5776-4aeb-4f07-933e-516c4be1da1a")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30275)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 153.445 83.593612) (xy 153.449795 83.532313) (xy 153.463362 83.485669) (xy 153.508117 83.425903)
-				(xy 153.573539 83.381893) (xy 153.654521 83.327623) (xy 153.696216 83.288574) (xy 153.736941 83.236671)
-				(xy 153.4875 83.069) (xy 153.193264 83.011473) (xy 153.150528 83.267022) (xy 153.144659 83.478925)
-				(xy 153.144722 83.493117) (xy 153.145 83.593612)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 153.205047 83.013776) (xy 153.485183 83.068547) (xy 153.489461 83.070318) (xy 153.726489 83.229645)
-				(xy 153.731443 83.237104) (xy 153.729672 83.245882) (xy 153.729167 83.246577) (xy 153.696771 83.287866)
-				(xy 153.695564 83.289184) (xy 153.655211 83.326976) (xy 153.653726 83.328155) (xy 153.573547 83.381886)
-				(xy 153.573548 83.381887) (xy 153.508116 83.425903) (xy 153.463362 83.485667) (xy 153.463361 83.485669)
-				(xy 153.449795 83.53231) (xy 153.449793 83.532321) (xy 153.445844 83.582824) (xy 153.441783 83.590805)
-				(xy 153.43418 83.593612) (xy 153.156668 83.593612) (xy 153.148395 83.590185) (xy 153.144968 83.581944)
-				(xy 153.144722 83.493128) (xy 153.144722 83.493117) (xy 153.144659 83.479066) (xy 153.144662 83.4788)
-				(xy 153.150505 83.267818) (xy 153.150659 83.266233) (xy 153.19128 83.023331) (xy 153.196025 83.015739)
-				(xy 153.20475 83.013723)
 			)
 		)
 	)
@@ -52752,46 +52771,6 @@
 				(xy 170.742919 100.312602) (xy 170.455575 100.965513) (xy 170.449106 100.971705) (xy 170.444866 100.9725)
 				(xy 170.060134 100.9725) (xy 170.051861 100.969073) (xy 170.049425 100.965513) (xy 169.76208 100.312602)
 				(xy 169.761884 100.303649) (xy 169.764102 100.300052) (xy 170.243815 99.76862) (xy 170.251902 99.764776)
-			)
-		)
-	)
-	(zone
-		(net 62)
-		(net_name "Net-(C39-Pad1)")
-		(layer "F.Cu")
-		(uuid "c3284f18-3d1a-46fd-b3df-ff3f9e930a9e")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30069)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 155.247377 92.362923) (xy 155.035245 92.575055) (xy 155.5 93.519431) (xy 156.013207 93.300707)
-				(xy 156.021148 92.6)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 155.254097 92.364982) (xy 156.012777 92.597435) (xy 156.019683 92.603135) (xy 156.021048 92.608755)
-				(xy 156.013293 93.293071) (xy 156.009773 93.301304) (xy 156.006181 93.303701) (xy 155.510192 93.515086)
-				(xy 155.501238 93.515177) (xy 155.495107 93.509489) (xy 155.392653 93.301304) (xy 155.038942 92.582569)
-				(xy 155.038365 92.573634) (xy 155.041166 92.569133) (xy 155.242403 92.367896) (xy 155.250675 92.36447)
 			)
 		)
 	)
@@ -53698,6 +53677,52 @@
 		)
 	)
 	(zone
+		(net 81)
+		(net_name "Net-(J4-Pad3)")
+		(layer "F.Cu")
+		(uuid "dd9b3c8d-b27f-4b6a-9cae-04e5570e9b44")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30005)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 137.856044 110.663912) (xy 137.746661 110.547593) (xy 137.658095 110.438761) (xy 137.591537 110.341594)
+				(xy 137.539491 110.248478) (xy 137.47117 110.069451) (xy 137.435421 109.873483) (xy 137.419855 109.645891)
+				(xy 137.403006 109.389572) (xy 137.358864 109.085401) (xy 136.279293 109.299293) (xy 136.065401 110.378864)
+				(xy 136.371594 110.423196) (xy 136.625891 110.439855) (xy 136.879431 110.458441) (xy 136.998848 110.478671)
+				(xy 137.117412 110.512421) (xy 137.238162 110.564362) (xy 137.364137 110.639166) (xy 137.498374 110.741503)
+				(xy 137.643912 110.876044)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 137.856044 110.663912) (xy 137.746661 110.547593) (xy 137.658095 110.438761) (xy 137.591537 110.341594)
+				(xy 137.539491 110.248478) (xy 137.47117 110.069451) (xy 137.435421 109.873483) (xy 137.419855 109.645891)
+				(xy 137.403006 109.389572) (xy 137.358864 109.085401) (xy 136.279293 109.299293) (xy 136.065401 110.378864)
+				(xy 136.371594 110.423196) (xy 136.625891 110.439855) (xy 136.879431 110.458441) (xy 136.998848 110.478671)
+				(xy 137.117412 110.512421) (xy 137.238162 110.564362) (xy 137.364137 110.639166) (xy 137.498374 110.741503)
+				(xy 137.643912 110.876044)
+			)
+		)
+	)
+	(zone
 		(net 4)
 		(net_name "Net-(U1-I_Time)")
 		(layer "F.Cu")
@@ -54374,91 +54399,6 @@
 		)
 	)
 	(zone
-		(net 62)
-		(net_name "Net-(C39-Pad1)")
-		(layer "F.Cu")
-		(uuid "e9ea8c52-4699-4b31-9347-bc5c4cc77da9")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30079)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 156.2125 92.0875) (xy 155.8125 92.0875) (xy 155.51903 92.754329) (xy 156.0125 93.301) (xy 156.50597 92.754329)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 156.213139 92.090927) (xy 156.215575 92.094487) (xy 156.502919 92.747397) (xy 156.503115 92.75635)
-				(xy 156.500895 92.75995) (xy 156.021185 93.291378) (xy 156.013098 93.295223) (xy 156.00466 93.292223)
-				(xy 156.003815 93.291378) (xy 155.524104 92.75995) (xy 155.521104 92.751512) (xy 155.522079 92.7474)
-				(xy 155.809425 92.094486) (xy 155.815894 92.088295) (xy 155.820134 92.0875) (xy 156.204866 92.0875)
-			)
-		)
-	)
-	(zone
-		(net 101)
-		(net_name "Net-(J5-Pad2)")
-		(layer "F.Cu")
-		(uuid "ea5f6183-e15a-491a-971d-b6fdb1372303")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30003)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 179.811136 82.28) (xy 179.978433 82.284914) (xy 180.124184 82.299311) (xy 180.243773 82.320907)
-				(xy 180.349769 82.349926) (xy 180.530496 82.428184) (xy 180.703131 82.542747) (xy 180.871207 82.680341)
-				(xy 181.053058 82.830166) (xy 181.278873 82.994617) (xy 181.891 82.08) (xy 181.278873 81.165383)
-				(xy 181.013599 81.361317) (xy 180.871206 81.47966) (xy 180.668208 81.64336) (xy 180.565549 81.711692)
-				(xy 180.454466 81.769739) (xy 180.32922 81.816547) (xy 180.184075 81.851163) (xy 180.013293 81.872632)
-				(xy 179.811136 81.88)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 179.811136 82.28) (xy 179.978433 82.284914) (xy 180.124184 82.299311) (xy 180.243773 82.320907)
-				(xy 180.349769 82.349926) (xy 180.530496 82.428184) (xy 180.703131 82.542747) (xy 180.871207 82.680341)
-				(xy 181.053058 82.830166) (xy 181.278873 82.994617) (xy 181.891 82.08) (xy 181.278873 81.165383)
-				(xy 181.013599 81.361317) (xy 180.871206 81.47966) (xy 180.668208 81.64336) (xy 180.565549 81.711692)
-				(xy 180.454466 81.769739) (xy 180.32922 81.816547) (xy 180.184075 81.851163) (xy 180.013293 81.872632)
-				(xy 179.811136 81.88)
-			)
-		)
-	)
-	(zone
 		(net 37)
 		(net_name "Net-(U1-CCA_IN–_A)")
 		(layer "F.Cu")
@@ -54986,54 +54926,6 @@
 		)
 	)
 	(zone
-		(net 80)
-		(net_name "Net-(J4-Pad4)")
-		(layer "F.Cu")
-		(uuid "f8b01931-2cf0-4ba0-9108-e33f87d9132e")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30005)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 142.75784 107.699) (xy 142.590093 107.703823) (xy 142.442693 107.717582) (xy 142.312953 107.739163)
-				(xy 142.197632 107.767527) (xy 141.985205 107.846369) (xy 141.775726 107.952453) (xy 141.633776 108.026638)
-				(xy 141.475823 108.098953) (xy 141.290241 108.165189) (xy 141.065401 108.221136) (xy 141.279 109.3)
-				(xy 142.358864 109.514599) (xy 142.382081 109.306048) (xy 142.374579 109.051969) (xy 142.345325 108.786958)
-				(xy 142.31491 108.480002) (xy 142.317131 108.346146) (xy 142.339481 108.229568) (xy 142.388344 108.133416)
-				(xy 142.424713 108.093984) (xy 142.470103 108.060839) (xy 142.525313 108.034375) (xy 142.59114 108.014984)
-				(xy 142.75784 107.999)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 142.75784 107.699) (xy 142.590093 107.703823) (xy 142.442693 107.717582) (xy 142.312953 107.739163)
-				(xy 142.197632 107.767527) (xy 141.985205 107.846369) (xy 141.775726 107.952453) (xy 141.633776 108.026638)
-				(xy 141.475823 108.098953) (xy 141.290241 108.165189) (xy 141.065401 108.221136) (xy 141.279 109.3)
-				(xy 142.358864 109.514599) (xy 142.382081 109.306048) (xy 142.374579 109.051969) (xy 142.345325 108.786958)
-				(xy 142.31491 108.480002) (xy 142.317131 108.346146) (xy 142.339481 108.229568) (xy 142.388344 108.133416)
-				(xy 142.424713 108.093984) (xy 142.470103 108.060839) (xy 142.525313 108.034375) (xy 142.59114 108.014984)
-				(xy 142.75784 107.999)
-			)
-		)
-	)
-	(zone
 		(net 3)
 		(net_name "Net-(U1-TIMING_–_B)")
 		(layer "F.Cu")
@@ -55418,13 +55310,13 @@
 		)
 	)
 	(zone
-		(net 72)
-		(net_name "Net-(C43-Pad1)")
+		(net 67)
+		(net_name "Net-(C47-Pad1)")
 		(layer "B.Cu")
-		(uuid "00cdcd3c-b2af-45f4-96d4-f0911d5ea55a")
+		(uuid "02d156e1-c299-4e1c-a412-a5aab61dacf1")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30012)
+		(priority 30001)
 		(attr
 			(teardrop
 				(type padvia)
@@ -55443,15 +55335,23 @@
 		)
 		(polygon
 			(pts
-				(xy 157.436993 92.075165) (xy 157.719835 92.358007) (xy 158.798172 91.81) (xy 158.560707 91.234293)
-				(xy 157.66 91.321828)
+				(xy 143.63 107.221136) (xy 143.625096 107.380731) (xy 143.610765 107.520312) (xy 143.589121 107.636083)
+				(xy 143.560081 107.738728) (xy 143.4818 107.913629) (xy 143.368507 108.077479) (xy 143.218583 108.249416)
+				(xy 143.049252 108.442576) (xy 142.865383 108.688873) (xy 143.78 109.301) (xy 144.694617 108.688873)
+				(xy 144.509454 108.441013) (xy 144.341417 108.249417) (xy 144.175279 108.056994) (xy 144.105144 107.958249)
+				(xy 144.045171 107.850547) (xy 143.996516 107.728436) (xy 143.960332 107.586464) (xy 143.937776 107.419181)
+				(xy 143.93 107.221136)
 			)
 		)
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
-				(xy 157.436993 92.075165) (xy 157.719835 92.358007) (xy 158.798172 91.81) (xy 158.560707 91.234293)
-				(xy 157.66 91.321828)
+				(xy 143.63 107.221136) (xy 143.625096 107.380731) (xy 143.610765 107.520312) (xy 143.589121 107.636083)
+				(xy 143.560081 107.738728) (xy 143.4818 107.913629) (xy 143.368507 108.077479) (xy 143.218583 108.249416)
+				(xy 143.049252 108.442576) (xy 142.865383 108.688873) (xy 143.78 109.301) (xy 144.694617 108.688873)
+				(xy 144.509454 108.441013) (xy 144.341417 108.249417) (xy 144.175279 108.056994) (xy 144.105144 107.958249)
+				(xy 144.045171 107.850547) (xy 143.996516 107.728436) (xy 143.960332 107.586464) (xy 143.937776 107.419181)
+				(xy 143.93 107.221136)
 			)
 		)
 	)
@@ -55490,52 +55390,6 @@
 			(pts
 				(xy 142.861993 104.845165) (xy 143.144835 105.128007) (xy 144.186138 104.58) (xy 143.940707 104.004293)
 				(xy 143.04 104.11532)
-			)
-		)
-	)
-	(zone
-		(net 66)
-		(net_name "Net-(C46-Pad1)")
-		(layer "B.Cu")
-		(uuid "0a0238eb-7625-4e03-9a3c-f93af351a91c")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30000)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 133.62 107.221136) (xy 133.615095 107.381714) (xy 133.600763 107.522196) (xy 133.579111 107.638777)
-				(xy 133.550056 107.742199) (xy 133.471691 107.918693) (xy 133.358156 108.08454) (xy 133.20953 108.257233)
-				(xy 133.044515 108.447792) (xy 132.865383 108.688873) (xy 133.78 109.301) (xy 134.694617 108.688873)
-				(xy 134.486568 108.403922) (xy 134.412551 108.310797) (xy 134.249559 108.097645) (xy 134.182454 107.991518)
-				(xy 134.125915 107.877549) (xy 134.080671 107.749633) (xy 134.047451 107.601662) (xy 134.026984 107.427532)
-				(xy 134.02 107.221136)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 133.62 107.221136) (xy 133.615095 107.381714) (xy 133.600763 107.522196) (xy 133.579111 107.638777)
-				(xy 133.550056 107.742199) (xy 133.471691 107.918693) (xy 133.358156 108.08454) (xy 133.20953 108.257233)
-				(xy 133.044515 108.447792) (xy 132.865383 108.688873) (xy 133.78 109.301) (xy 134.694617 108.688873)
-				(xy 134.486568 108.403922) (xy 134.412551 108.310797) (xy 134.249559 108.097645) (xy 134.182454 107.991518)
-				(xy 134.125915 107.877549) (xy 134.080671 107.749633) (xy 134.047451 107.601662) (xy 134.026984 107.427532)
-				(xy 134.02 107.221136)
 			)
 		)
 	)
@@ -58011,13 +57865,13 @@
 		)
 	)
 	(zone
-		(net 1)
-		(net_name "GND")
+		(net 66)
+		(net_name "Net-(C46-Pad1)")
 		(layer "B.Cu")
-		(uuid "1ab9154d-b572-4189-a8e1-d5e2c2342c36")
+		(uuid "1aae00e7-bcbd-4ebc-aba6-0b38be52531b")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30024)
+		(priority 30000)
 		(attr
 			(teardrop
 				(type padvia)
@@ -58036,13 +57890,23 @@
 		)
 		(polygon
 			(pts
-				(xy 158.71 87.135) (xy 158.41 87.135) (xy 157.985 87.71) (xy 158.56 88.286) (xy 159.135 87.71)
+				(xy 133.62 107.221136) (xy 133.615095 107.381714) (xy 133.600763 107.522196) (xy 133.579111 107.638777)
+				(xy 133.550056 107.742199) (xy 133.471691 107.918693) (xy 133.358156 108.08454) (xy 133.20953 108.257233)
+				(xy 133.044515 108.447792) (xy 132.865383 108.688873) (xy 133.78 109.301) (xy 134.694617 108.688873)
+				(xy 134.486568 108.403922) (xy 134.412551 108.310797) (xy 134.249559 108.097645) (xy 134.182454 107.991518)
+				(xy 134.125915 107.877549) (xy 134.080671 107.749633) (xy 134.047451 107.601662) (xy 134.026984 107.427532)
+				(xy 134.02 107.221136)
 			)
 		)
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
-				(xy 158.71 87.135) (xy 158.41 87.135) (xy 157.985 87.71) (xy 158.56 88.286) (xy 159.135 87.71)
+				(xy 133.62 107.221136) (xy 133.615095 107.381714) (xy 133.600763 107.522196) (xy 133.579111 107.638777)
+				(xy 133.550056 107.742199) (xy 133.471691 107.918693) (xy 133.358156 108.08454) (xy 133.20953 108.257233)
+				(xy 133.044515 108.447792) (xy 132.865383 108.688873) (xy 133.78 109.301) (xy 134.694617 108.688873)
+				(xy 134.486568 108.403922) (xy 134.412551 108.310797) (xy 134.249559 108.097645) (xy 134.182454 107.991518)
+				(xy 134.125915 107.877549) (xy 134.080671 107.749633) (xy 134.047451 107.601662) (xy 134.026984 107.427532)
+				(xy 134.02 107.221136)
 			)
 		)
 	)
@@ -58155,6 +58019,44 @@
 		)
 	)
 	(zone
+		(net 72)
+		(net_name "Net-(C43-Pad1)")
+		(layer "B.Cu")
+		(uuid "2cc3e078-e2e2-4b8c-8857-b2ac50282261")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30007)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 157.036313 93.04153) (xy 156.75347 92.758687) (xy 156.378171 92.60903) (xy 156.019293 93.290707)
+				(xy 156.5325 93.62295)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 157.036313 93.04153) (xy 156.75347 92.758687) (xy 156.378171 92.60903) (xy 156.019293 93.290707)
+				(xy 156.5325 93.62295)
+			)
+		)
+	)
+	(zone
 		(net 77)
 		(net_name "Net-(U4A-+)")
 		(layer "B.Cu")
@@ -58223,6 +58125,78 @@
 			(layer "B.Cu")
 			(pts
 				(xy 129.895001 91.115) (xy 130.295001 91.115) (xy 130.650971 90.385671) (xy 130.095001 89.639) (xy 129.539031 90.385671)
+			)
+		)
+	)
+	(zone
+		(net 1)
+		(net_name "GND")
+		(layer "B.Cu")
+		(uuid "3648a46d-a084-4b83-b7dc-f08938dfe07e")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30004)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 158.71 87.135) (xy 158.41 87.135) (xy 157.985 87.71) (xy 158.56 88.286) (xy 159.135 87.71)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 158.71 87.135) (xy 158.41 87.135) (xy 157.985 87.71) (xy 158.56 88.286) (xy 159.135 87.71)
+			)
+		)
+	)
+	(zone
+		(net 1)
+		(net_name "GND")
+		(layer "B.Cu")
+		(uuid "36da1c20-1020-4c80-a3a3-d54ff07ed53d")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30005)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 158.41 87.055) (xy 158.71 87.055) (xy 159.135 86.48) (xy 158.56 85.904) (xy 157.985 86.48)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 158.41 87.055) (xy 158.71 87.055) (xy 159.135 86.48) (xy 158.56 85.904) (xy 157.985 86.48)
 			)
 		)
 	)
@@ -58301,13 +58275,13 @@
 		)
 	)
 	(zone
-		(net 1)
-		(net_name "GND")
+		(net 73)
+		(net_name "Net-(C44-Pad1)")
 		(layer "B.Cu")
-		(uuid "433e9369-a534-4a38-8697-7e70f0ab1179")
+		(uuid "51b21d75-d6d6-4831-9e3b-1cbf7a04c256")
 		(name "$teardrop_padvia$")
 		(hatch none 0.1)
-		(priority 30025)
+		(priority 30003)
 		(attr
 			(teardrop
 				(type padvia)
@@ -58326,13 +58300,13 @@
 		)
 		(polygon
 			(pts
-				(xy 158.41 87.055) (xy 158.71 87.055) (xy 159.135 86.48) (xy 158.56 85.904) (xy 157.985 86.48)
+				(xy 157.085 82.87) (xy 157.085 83.27) (xy 157.814329 83.51097) (xy 158.561 82.955) (xy 157.750962 82.441369)
 			)
 		)
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
-				(xy 158.41 87.055) (xy 158.71 87.055) (xy 159.135 86.48) (xy 158.56 85.904) (xy 157.985 86.48)
+				(xy 157.085 82.87) (xy 157.085 83.27) (xy 157.814329 83.51097) (xy 158.561 82.955) (xy 157.750962 82.441369)
 			)
 		)
 	)
@@ -58371,6 +58345,42 @@
 			(pts
 				(xy 138.8875 91.388018) (xy 138.4875 91.388018) (xy 137.561381 91.616545) (xy 137.717453 92.802173)
 				(xy 138.517453 93.050184)
+			)
+		)
+	)
+	(zone
+		(net 73)
+		(net_name "Net-(C44-Pad1)")
+		(layer "B.Cu")
+		(uuid "5c37993a-0227-4b4f-8a47-ccdd1fd20d9f")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30006)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 156.3375 83.27) (xy 156.3375 82.87) (xy 155.812568 82.5575) (xy 155.3115 83.07) (xy 155.812568 83.5825)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 156.3375 83.27) (xy 156.3375 82.87) (xy 155.812568 82.5575) (xy 155.3115 83.07) (xy 155.812568 83.5825)
 			)
 		)
 	)
@@ -58449,52 +58459,6 @@
 		)
 	)
 	(zone
-		(net 67)
-		(net_name "Net-(C47-Pad1)")
-		(layer "B.Cu")
-		(uuid "6ac6981d-9040-4416-9e0c-3928a4ee25b6")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 143.63 107.221136) (xy 143.625096 107.380731) (xy 143.610765 107.520312) (xy 143.589121 107.636083)
-				(xy 143.560081 107.738728) (xy 143.4818 107.913629) (xy 143.368507 108.077479) (xy 143.218583 108.249416)
-				(xy 143.049252 108.442576) (xy 142.865383 108.688873) (xy 143.78 109.301) (xy 144.694617 108.688873)
-				(xy 144.509454 108.441013) (xy 144.341417 108.249417) (xy 144.175279 108.056994) (xy 144.105144 107.958249)
-				(xy 144.045171 107.850547) (xy 143.996516 107.728436) (xy 143.960332 107.586464) (xy 143.937776 107.419181)
-				(xy 143.93 107.221136)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 143.63 107.221136) (xy 143.625096 107.380731) (xy 143.610765 107.520312) (xy 143.589121 107.636083)
-				(xy 143.560081 107.738728) (xy 143.4818 107.913629) (xy 143.368507 108.077479) (xy 143.218583 108.249416)
-				(xy 143.049252 108.442576) (xy 142.865383 108.688873) (xy 143.78 109.301) (xy 144.694617 108.688873)
-				(xy 144.509454 108.441013) (xy 144.341417 108.249417) (xy 144.175279 108.056994) (xy 144.105144 107.958249)
-				(xy 144.045171 107.850547) (xy 143.996516 107.728436) (xy 143.960332 107.586464) (xy 143.937776 107.419181)
-				(xy 143.93 107.221136)
-			)
-		)
-	)
-	(zone
 		(net 29)
 		(net_name "Net-(U1-CAP_2–_B)")
 		(layer "B.Cu")
@@ -58565,42 +58529,6 @@
 			(pts
 				(xy 118.736827 88.009619) (xy 119.090381 88.363173) (xy 120.219238 87.8) (xy 119.950707 87.149293)
 				(xy 119.3 86.880762)
-			)
-		)
-	)
-	(zone
-		(net 73)
-		(net_name "Net-(C44-Pad1)")
-		(layer "B.Cu")
-		(uuid "716ce67f-2765-4fa3-8096-20d7de188b58")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30031)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 156.3375 83.27) (xy 156.3375 82.87) (xy 155.812568 82.5575) (xy 155.3115 83.07) (xy 155.812568 83.5825)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 156.3375 83.27) (xy 156.3375 82.87) (xy 155.812568 82.5575) (xy 155.3115 83.07) (xy 155.812568 83.5825)
 			)
 		)
 	)
@@ -59065,44 +58993,6 @@
 		)
 	)
 	(zone
-		(net 72)
-		(net_name "Net-(C43-Pad1)")
-		(layer "B.Cu")
-		(uuid "a031e5bf-32d8-4c08-8fa0-5a76b4df1136")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30032)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 157.036313 93.04153) (xy 156.75347 92.758687) (xy 156.378171 92.60903) (xy 156.019293 93.290707)
-				(xy 156.5325 93.62295)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 157.036313 93.04153) (xy 156.75347 92.758687) (xy 156.378171 92.60903) (xy 156.019293 93.290707)
-				(xy 156.5325 93.62295)
-			)
-		)
-	)
-	(zone
 		(net 29)
 		(net_name "Net-(U1-CAP_2–_B)")
 		(layer "B.Cu")
@@ -59179,6 +59069,44 @@
 		)
 	)
 	(zone
+		(net 72)
+		(net_name "Net-(C43-Pad1)")
+		(layer "B.Cu")
+		(uuid "ddf77972-6a9e-433d-855e-283570ea8dc0")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 157.436993 92.075165) (xy 157.719835 92.358007) (xy 158.798172 91.81) (xy 158.560707 91.234293)
+				(xy 157.66 91.321828)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 157.436993 92.075165) (xy 157.719835 92.358007) (xy 158.798172 91.81) (xy 158.560707 91.234293)
+				(xy 157.66 91.321828)
+			)
+		)
+	)
+	(zone
 		(net 76)
 		(net_name "Net-(U4B-+)")
 		(layer "B.Cu")
@@ -59251,42 +59179,6 @@
 			(pts
 				(xy 140.8325 84.248673) (xy 140.4325 84.248673) (xy 140.13903 84.915502) (xy 140.6325 85.462173)
 				(xy 141.12597 84.915502)
-			)
-		)
-	)
-	(zone
-		(net 73)
-		(net_name "Net-(C44-Pad1)")
-		(layer "B.Cu")
-		(uuid "fb539f35-2b19-4008-ace4-051c17633a51")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30019)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 157.085 82.87) (xy 157.085 83.27) (xy 157.814329 83.51097) (xy 158.561 82.955) (xy 157.750962 82.441369)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 157.085 82.87) (xy 157.085 83.27) (xy 157.814329 83.51097) (xy 158.561 82.955) (xy 157.750962 82.441369)
 			)
 		)
 	)
@@ -61489,6 +61381,52 @@
 		)
 	)
 	(zone
+		(net 69)
+		(net_name "Net-(J2-Pin_4)")
+		(layer "In2.Cu")
+		(uuid "45b0f2b1-d57e-48ca-a345-557e306a31dd")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30000)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 179.811136 74.78) (xy 179.978433 74.784914) (xy 180.124184 74.799311) (xy 180.243773 74.820907)
+				(xy 180.349769 74.849926) (xy 180.530496 74.928184) (xy 180.703131 75.042747) (xy 180.871207 75.180341)
+				(xy 181.053058 75.330166) (xy 181.278873 75.494617) (xy 181.891 74.58) (xy 181.278873 73.665383)
+				(xy 181.013599 73.861317) (xy 180.871206 73.97966) (xy 180.668208 74.14336) (xy 180.565549 74.211692)
+				(xy 180.454466 74.269739) (xy 180.32922 74.316547) (xy 180.184075 74.351163) (xy 180.013293 74.372632)
+				(xy 179.811136 74.38)
+			)
+		)
+		(filled_polygon
+			(layer "In2.Cu")
+			(pts
+				(xy 179.811136 74.78) (xy 179.978433 74.784914) (xy 180.124184 74.799311) (xy 180.243773 74.820907)
+				(xy 180.349769 74.849926) (xy 180.530496 74.928184) (xy 180.703131 75.042747) (xy 180.871207 75.180341)
+				(xy 181.053058 75.330166) (xy 181.278873 75.494617) (xy 181.891 74.58) (xy 181.278873 73.665383)
+				(xy 181.013599 73.861317) (xy 180.871206 73.97966) (xy 180.668208 74.14336) (xy 180.565549 74.211692)
+				(xy 180.454466 74.269739) (xy 180.32922 74.316547) (xy 180.184075 74.351163) (xy 180.013293 74.372632)
+				(xy 179.811136 74.38)
+			)
+		)
+	)
+	(zone
 		(net 90)
 		(net_name "/E4")
 		(layer "In2.Cu")
@@ -61661,52 +61599,6 @@
 				(xy 135.420742 98.58568) (xy 135.411841 98.584702) (xy 135.406238 98.577716) (xy 135.406004 98.576766)
 				(xy 135.38039 98.450157) (xy 135.349469 98.297318) (xy 135.349469 98.29268) (xy 135.37709 98.156156)
 				(xy 135.406047 98.01302) (xy 135.411047 98.005592) (xy 135.419835 98.003873)
-			)
-		)
-	)
-	(zone
-		(net 69)
-		(net_name "Net-(J2-Pin_4)")
-		(layer "In2.Cu")
-		(uuid "72147007-3647-45f5-9ba1-6f47d617bcf1")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 179.811136 74.78) (xy 179.978433 74.784914) (xy 180.124184 74.799311) (xy 180.243773 74.820907)
-				(xy 180.349769 74.849926) (xy 180.530496 74.928184) (xy 180.703131 75.042747) (xy 180.871207 75.180341)
-				(xy 181.053058 75.330166) (xy 181.278873 75.494617) (xy 181.891 74.58) (xy 181.278873 73.665383)
-				(xy 181.013599 73.861317) (xy 180.871206 73.97966) (xy 180.668208 74.14336) (xy 180.565549 74.211692)
-				(xy 180.454466 74.269739) (xy 180.32922 74.316547) (xy 180.184075 74.351163) (xy 180.013293 74.372632)
-				(xy 179.811136 74.38)
-			)
-		)
-		(filled_polygon
-			(layer "In2.Cu")
-			(pts
-				(xy 179.811136 74.78) (xy 179.978433 74.784914) (xy 180.124184 74.799311) (xy 180.243773 74.820907)
-				(xy 180.349769 74.849926) (xy 180.530496 74.928184) (xy 180.703131 75.042747) (xy 180.871207 75.180341)
-				(xy 181.053058 75.330166) (xy 181.278873 75.494617) (xy 181.891 74.58) (xy 181.278873 73.665383)
-				(xy 181.013599 73.861317) (xy 180.871206 73.97966) (xy 180.668208 74.14336) (xy 180.565549 74.211692)
-				(xy 180.454466 74.269739) (xy 180.32922 74.316547) (xy 180.184075 74.351163) (xy 180.013293 74.372632)
-				(xy 179.811136 74.38)
 			)
 		)
 	)
@@ -62013,52 +61905,6 @@
 		)
 	)
 	(zone
-		(net 68)
-		(net_name "Net-(J2-Pin_1)")
-		(layer "In2.Cu")
-		(uuid "d6fbf0d5-1539-4eb8-8b4a-1064a9a939ff")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 180.2786 78.251443) (xy 180.393422 78.373214) (xy 180.486303 78.486456) (xy 180.555595 78.586289)
-				(xy 180.610025 78.681759) (xy 180.682482 78.864889) (xy 180.723545 79.067969) (xy 180.745099 79.284109)
-				(xy 180.767745 79.51864) (xy 180.811136 79.794599) (xy 181.890707 79.580707) (xy 182.104599 78.501136)
-				(xy 181.778475 78.452105) (xy 181.594109 78.435099) (xy 181.334814 78.407312) (xy 181.213905 78.383039)
-				(xy 181.094312 78.345536) (xy 180.972652 78.290073) (xy 180.845542 78.211917) (xy 180.7096 78.106337)
-				(xy 180.561443 77.9686)
-			)
-		)
-		(filled_polygon
-			(layer "In2.Cu")
-			(pts
-				(xy 180.2786 78.251443) (xy 180.393422 78.373214) (xy 180.486303 78.486456) (xy 180.555595 78.586289)
-				(xy 180.610025 78.681759) (xy 180.682482 78.864889) (xy 180.723545 79.067969) (xy 180.745099 79.284109)
-				(xy 180.767745 79.51864) (xy 180.811136 79.794599) (xy 181.890707 79.580707) (xy 182.104599 78.501136)
-				(xy 181.778475 78.452105) (xy 181.594109 78.435099) (xy 181.334814 78.407312) (xy 181.213905 78.383039)
-				(xy 181.094312 78.345536) (xy 180.972652 78.290073) (xy 180.845542 78.211917) (xy 180.7096 78.106337)
-				(xy 180.561443 77.9686)
-			)
-		)
-	)
-	(zone
 		(net 13)
 		(net_name "Net-(C10-Pad1)")
 		(layer "In2.Cu")
@@ -62151,6 +61997,52 @@
 				(xy 181.110301 92.586424) (xy 181.11019 92.585953) (xy 181.100287 92.53942) (xy 181.061795 92.438194)
 				(xy 181.024622 92.382701) (xy 180.976466 92.32877) (xy 180.973512 92.320316) (xy 180.976919 92.312705)
 				(xy 181.10282 92.186804) (xy 181.111092 92.183378)
+			)
+		)
+	)
+	(zone
+		(net 68)
+		(net_name "Net-(J2-Pin_1)")
+		(layer "In2.Cu")
+		(uuid "fda927c9-1e12-4913-8705-8c80adf8cced")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 180.2786 78.251443) (xy 180.393422 78.373214) (xy 180.486303 78.486456) (xy 180.555595 78.586289)
+				(xy 180.610025 78.681759) (xy 180.682482 78.864889) (xy 180.723545 79.067969) (xy 180.745099 79.284109)
+				(xy 180.767745 79.51864) (xy 180.811136 79.794599) (xy 181.890707 79.580707) (xy 182.104599 78.501136)
+				(xy 181.778475 78.452105) (xy 181.594109 78.435099) (xy 181.334814 78.407312) (xy 181.213905 78.383039)
+				(xy 181.094312 78.345536) (xy 180.972652 78.290073) (xy 180.845542 78.211917) (xy 180.7096 78.106337)
+				(xy 180.561443 77.9686)
+			)
+		)
+		(filled_polygon
+			(layer "In2.Cu")
+			(pts
+				(xy 180.2786 78.251443) (xy 180.393422 78.373214) (xy 180.486303 78.486456) (xy 180.555595 78.586289)
+				(xy 180.610025 78.681759) (xy 180.682482 78.864889) (xy 180.723545 79.067969) (xy 180.745099 79.284109)
+				(xy 180.767745 79.51864) (xy 180.811136 79.794599) (xy 181.890707 79.580707) (xy 182.104599 78.501136)
+				(xy 181.778475 78.452105) (xy 181.594109 78.435099) (xy 181.334814 78.407312) (xy 181.213905 78.383039)
+				(xy 181.094312 78.345536) (xy 180.972652 78.290073) (xy 180.845542 78.211917) (xy 180.7096 78.106337)
+				(xy 180.561443 77.9686)
 			)
 		)
 	)

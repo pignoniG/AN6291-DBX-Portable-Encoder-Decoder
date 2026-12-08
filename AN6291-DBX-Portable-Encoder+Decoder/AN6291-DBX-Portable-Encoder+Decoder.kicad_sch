@@ -10062,7 +10062,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "NP"
 			(at 298.45 86.36 0)
 			(effects
 				(font
@@ -10448,7 +10448,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "100"
 			(at 308.61 83.82 0)
 			(effects
 				(font
@@ -15737,7 +15737,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "4.7k"
+		(property "Value" "100"
 			(at 308.61 38.1 0)
 			(effects
 				(font
@@ -16172,7 +16172,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "NP"
 			(at 298.45 40.64 0)
 			(effects
 				(font
@@ -17573,7 +17573,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "NP"
 			(at 299.72 95.25 0)
 			(effects
 				(font
@@ -21562,7 +21562,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uf"
+		(property "Value" "NP"
 			(at 299.72 49.53 0)
 			(effects
 				(font
